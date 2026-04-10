@@ -1,0 +1,19 @@
+/* Reset completo */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #000; /* negro real */
+}
+
+/* Angular root */
+app-root {
+  display: block;
+  min-height: 100%;
+  background: #000;
+}
+
+/* Evita scroll raro */
+* {
+  box-sizing: border-box;
+}

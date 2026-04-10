@@ -1,0 +1,78 @@
+<h2>Gestión de Productos</h2> 
+
+<form (ngSubmit)="guardarProducto()"> 
+
+  <input 
+    [(ngModel)]="producto.nombre" 
+    name="nombre" 
+    placeholder="Nombre del producto" 
+    required
+  > 
+
+  <input 
+    [(ngModel)]="producto.descripcion" 
+    name="descripcion" 
+    placeholder="Descripción"
+  > 
+
+  <input 
+    type="number" 
+    [(ngModel)]="producto.precio" 
+    name="precio" 
+    placeholder="Precio" 
+    required
+  > 
+
+  <select [(ngModel)]="producto.categoria" name="categoria"> 
+    <option *ngFor="let c of categorias" [value]="c">{{ c }}</option> 
+  </select> 
+
+  <button type="submit">
+    {{ estado === 'EDITANDO' ? 'Actualizar' : 'Guardar' }}
+  </button> 
+
+  <button 
+    type="button" 
+    (click)="cancelar()"
+    [disabled]="estado === 'INACTIVO'"
+  >
+    Cancelar
+  </button> 
+
+</form> 
+
+<hr> 
+
+<ul> 
+  <li *ngFor="let p of productos">
+
+  <div class="info">
+    <strong>{{ p.nombre }}</strong>
+    <span>({{ p.categoria }})</span>
+  </div>
+
+  <div class="precio">
+    ${{ p.precio }}
+  </div>
+
+  <div class="acciones">
+    <button class="btn-editar" (click)="editarProducto(p)">
+      ✏️
+    </button>
+
+    <button class="btn-eliminar" (click)="eliminarProducto(p.id)">
+      🗑️
+    </button>
+
+    <button class="btn-social" (click)="contactarPorWhatsapp(p)">
+      💬
+    </button>
+
+    <button class="btn-social"(click)= "compartirFacebook(p)">
+      📘
+    </button>
+
+  </div>
+
+</li>
+</ul>

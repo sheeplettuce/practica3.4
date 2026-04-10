@@ -1,0 +1,234 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #000, #0a0a0a, #111);
+  color: #eaeaea;
+  font-family: 'Inter', 'Helvetica Neue', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+
+
+  /* CENTRADO PRO */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Título */
+h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  color: #ffffff;
+  margin-bottom: 25px;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Formulario */
+form {
+  width: 100%;
+  max-width: 420px; /* controla el tamaño */
+  padding: 25px;
+
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Inputs y select */
+input,
+select {
+  width: 100%;
+  max-width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+
+  border-radius: 12px;
+  border: 1px solid transparent;
+  outline: none;
+
+  background: #0f0f0f;
+  color: #fff;
+
+  box-sizing: border-box;
+}
+/* Placeholder */
+input::placeholder {
+  color: #777;
+}
+
+/* Focus */
+input:focus,
+select:focus {
+  border: 1px solid #00f0ff;
+  box-shadow: 0 0 8px #00f0ff55;
+}
+
+/* Botones */
+button {
+  margin-top: 10px;
+  margin-right: 8px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+/* Botón principal */
+button[type="submit"] {
+  background: #ffffff;
+  color: #000;
+  font-weight: 600;
+
+  box-shadow: none;
+}
+
+button[type="submit"]:hover {
+  background: #e6e6e6;
+  transform: translateY(-1px);
+}
+
+/* Botón cancelar */
+button[type="button"] {
+  background: #1a1a1a;
+  color: #ccc;
+}
+
+button[type="button"]:hover {
+  background: #333;
+}
+
+/* Línea separadora */
+hr {
+  margin: 30px auto;
+  width: 60%;
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #00f0ff55, transparent);
+}
+
+/* Lista */
+ul {
+  width: 100%;
+  max-width: 500px;
+  padding: 0;
+}
+
+/* Item */
+/* Item */
+li {
+  margin: 12px 0;
+  padding: 16px 18px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(10px);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: 0.3s;
+}
+
+/* Hover */
+li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px #00f0ff22;
+}
+
+/* Info producto */
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/* Contenedor botones */
+.acciones {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Botón base */
+.btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+/* Iconos */
+.btn lucide-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* Editar */
+.btn.editar {
+  background: #00c896;
+  color: #000;
+}
+
+.btn.editar:hover {
+  background: #00ffbb;
+  transform: scale(1.05);
+}
+
+/* Eliminar */
+.btn.eliminar {
+  background: #ff4d4d;
+  color: #fff;
+}
+
+.btn.eliminar:hover {
+  background: #ff1a1a;
+  transform: scale(1.05);
+}
+
+/* WhatsApp */
+.btn.whatsapp {
+  background: #25D366;
+  color: #000;
+}
+
+.btn.whatsapp:hover {
+  background: #1ebe5d;
+}
+
+/* Facebook */
+.btn.facebook {
+  background: #1877f2;
+  color: #fff;
+}
+
+.btn.facebook:hover {
+  background: #0d5ed7;
+}
+
+/* Twitter/X */
+.btn.twitter {
+  background: #1da1f2;
+  color: #fff;
+}
+
+.btn.twitter:hover {
+  background: #0c85d0;
+}
